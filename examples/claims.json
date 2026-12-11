@@ -1,0 +1,78 @@
+{
+  "manuscript": "manuscript.tex",
+  "receipts": "receipts.csv",
+  "claims": [
+    {
+      "id": "C1",
+      "quote": "With reallocation, all 4 simulated passes met the service target.",
+      "series": "service",
+      "population": "four-test-passes",
+      "kind": "simulation",
+      "metric": "all_streams_met",
+      "unit": "boolean",
+      "n": 4,
+      "op": "count_true",
+      "stated": "4"
+    },
+    {
+      "id": "C2",
+      "quote": "Reallocation restored the reference mean throughput of 5.0 Mbit/s.",
+      "series": "adapted",
+      "population": "four-test-passes",
+      "kind": "simulation",
+      "metric": "effective_rate",
+      "unit": "Mbit/s",
+      "n": 4,
+      "op": "mean",
+      "stated": "5.0"
+    },
+    {
+      "id": "C3",
+      "quote": "The mean throughput across the entire campaign was 4.5 Mbit/s.",
+      "series": "adapted",
+      "population": "entire-campaign",
+      "kind": "simulation",
+      "metric": "effective_rate",
+      "unit": "Mbit/s",
+      "n": 4,
+      "op": "mean",
+      "stated": "4.5"
+    },
+    {
+      "id": "C4",
+      "quote": "Hardware measurements gave a mean command latency of 12 ms.",
+      "series": "latency",
+      "population": "four-test-passes",
+      "kind": "measurement",
+      "metric": "command_latency",
+      "unit": "ms",
+      "n": 4,
+      "op": "mean",
+      "stated": "12"
+    },
+    {
+      "id": "C5",
+      "quote": "The reference configuration averaged 5.0 Mbit/s on the four test passes.",
+      "series": "reference",
+      "population": "four-test-passes",
+      "kind": "simulation",
+      "metric": "effective_rate",
+      "unit": "Mbit/s",
+      "n": 4,
+      "op": "mean",
+      "stated": "5.0"
+    },
+    {
+      "id": "C6",
+      "quote": "Under intermittent blockage the mean throughput was 3.0 Mbit/s.",
+      "series": "blocked",
+      "population": "four-test-passes",
+      "kind": "simulation",
+      "metric": "effective_rate",
+      "unit": "Mbit/s",
+      "n": 4,
+      "op": "mean",
+      "stated": "3.0"
+    }
+  ]
+}

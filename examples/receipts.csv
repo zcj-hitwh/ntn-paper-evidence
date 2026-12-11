@@ -1,0 +1,17 @@
+series,sample,population,kind,metric,unit,value
+service,p01,four-test-passes,simulation,all_streams_met,boolean,1
+service,p02,four-test-passes,simulation,all_streams_met,boolean,1
+service,p03,four-test-passes,simulation,all_streams_met,boolean,1
+service,p04,four-test-passes,simulation,all_streams_met,boolean,1
+adapted,p01,four-test-passes,simulation,effective_rate,Mbit/s,4.1
+adapted,p02,four-test-passes,simulation,effective_rate,Mbit/s,4.3
+adapted,p03,four-test-passes,simulation,effective_rate,Mbit/s,4.7
+adapted,p04,four-test-passes,simulation,effective_rate,Mbit/s,4.9
+reference,p01,four-test-passes,simulation,effective_rate,Mbit/s,4.8
+reference,p02,four-test-passes,simulation,effective_rate,Mbit/s,4.9
+reference,p03,four-test-passes,simulation,effective_rate,Mbit/s,5.1
+reference,p04,four-test-passes,simulation,effective_rate,Mbit/s,5.2
+latency,p01,four-test-passes,simulation,command_latency,ms,12
+latency,p02,four-test-passes,simulation,command_latency,ms,11
+latency,p03,four-test-passes,simulation,command_latency,ms,12
+latency,p04,four-test-passes,simulation,command_latency,ms,13
